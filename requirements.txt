@@ -1,0 +1,41 @@
+# Dependências gerais do Risk Data Pipeline & API
+
+# Core Python
+python-dateutil>=2.8.0
+pytz>=2021.1
+
+# Data processing
+pandas>=1.5.0
+numpy>=1.21.0
+pyarrow>=10.0.0
+
+# Database drivers
+oracledb>=1.4.0
+
+# HTTP requests
+requests>=2.28.0
+
+# Logging e configuração
+python-dotenv>=0.19.0
+pyyaml>=6.0
+
+# Utilitários
+click>=8.0.0
+tqdm>=4.62.0
+
+# Para testes
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-asyncio>=0.21.0
+pytest-mock>=3.10.0
+httpx>=0.24.0
+
+# Para desenvolvimento
+black>=22.0.0
+flake8>=4.0.0
+mypy>=0.950
+pre-commit>=2.20.0
+
+# Para documentação
+sphinx>=5.0.0
+sphinx-rtd-theme>=1.0.0
